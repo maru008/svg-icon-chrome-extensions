@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SVG Preview Downloader</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>SVG Preview Downloader</h1>
+
+      <label for="filenameInput">File name</label>
+      <input
+        id="filenameInput"
+        type="text"
+        placeholder="image.svg"
+        autocomplete="off"
+      />
+
+      <label for="svgInput">SVG code</label>
+      <textarea id="svgInput" spellcheck="false"></textarea>
+
+      <div class="actions">
+        <button id="copyBtn" type="button">Copy</button>
+        <button id="downloadBtn" type="button">Download</button>
+      </div>
+
+      <p id="status" class="status" aria-live="polite"></p>
+
+      <section class="previewSection">
+        <h2>Preview</h2>
+        <div id="preview" class="preview"></div>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
